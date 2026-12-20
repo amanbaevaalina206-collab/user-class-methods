@@ -1,0 +1,230 @@
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 1
+
+Name: Aigerim
+Surname: Sadykova
+Birthday (YYYY-MM-DD): 2006-03-15
+
+User added:
+ID: 263160530
+Name: Aigerim Sadykova
+Email: aigerim.sadykova@university.kg
+Birthday: 2006-03-15
+Age: 20
+Generated password: f0@@HGgWgrjQ
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 1
+
+Name: Timur
+Surname: Asanov
+Birthday (YYYY-MM-DD): 2003-07-09
+
+User added:
+ID: 261138156
+Name: Timur Asanov
+Email: timur.asanov@university.kg
+Birthday: 2003-07-09
+Age: 23
+Generated password: Le0GpyIdT8_e
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 5
+
+------------------------------
+ID: 263160530
+Name: Aigerim Sadykova
+Email: aigerim.sadykova@university.kg
+Birthday: 2006-03-15
+Age: 20
+------------------------------
+ID: 261138156
+Name: Timur Asanov
+Email: timur.asanov@university.kg
+Birthday: 2003-07-09
+Age: 23
+
+Total users: 2
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 2
+
+User ID: 261138156
+ID: 261138156
+Name: Timur Asanov
+Email: timur.asanov@university.kg
+Birthday: 2003-07-09
+Age: 23
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 3
+
+User ID: 263160530
+Leave a field empty to keep the old value.
+New name: Aizhan
+New surname: 
+New email: aizhan.sadykova@university.kg
+
+Updated:
+ID: 263160530
+Name: Aizhan Sadykova
+Email: aizhan.sadykova@university.kg
+Birthday: 2006-03-15
+Age: 20
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 4
+
+User ID: 261138156
+User deleted.
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 2
+
+User ID: 261138156
+User not found.
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 5
+
+------------------------------
+ID: 263160530
+Name: Aizhan Sadykova
+Email: aizhan.sadykova@university.kg
+Birthday: 2006-03-15
+Age: 20
+
+Total users: 1
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 6
+
+Password to check: qwerty123
+Weak password
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 6
+
+Password to check: Qwerty12!
+Strong password
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 7
+
+Email to check: aigerim.sadykova@university.kg
+Valid email
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 7
+
+Email to check: aigerim@@mail
+Invalid email
+
+===== User Management =====
+1 - Add user
+2 - Find user
+3 - Update user
+4 - Delete user
+5 - List all users
+6 - Check password strength
+7 - Validate email
+0 - Exit
+Choose: 0
+Goodbye!
